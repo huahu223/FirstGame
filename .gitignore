@@ -1,0 +1,28 @@
+# Unreal Engine generated files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# IDE and local user files
+.vs/
+.idea/
+*.sln.DotSettings.user
+*.opensdf
+*.sdf
+*.suo
+*.user
+*.userosscache
+*.VC.db
+*.VC.opendb
+
+# Build artifacts
+*.target
+*.modules
+*.pdb
+*.obj
+*.log
+
+# OS files
+Thumbs.db
+Desktop.ini
